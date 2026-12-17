@@ -1,3 +1,7 @@
+// Revision (thinking_revised): kept the "Dependency Issues" line verbatim —
+// trillion-parameter agent, is-even/is-odd/is-number transitive chain, and
+// the abandoned-maintainer detail, with the modulo punchline landing last.
+//
 // Just One More Dependency — entry for
 // u-neon-autonomous-just-one-more-dependency-605004a7
 //
